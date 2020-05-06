@@ -1,4 +1,3 @@
-# Benchmark onderzoek
 ![dating picture](https://liftoff.io/wp-content/uploads/2019/02/dating2019-img-resources-04.png)  
 
 ## Tinder
