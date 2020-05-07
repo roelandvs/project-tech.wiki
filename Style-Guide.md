@@ -1,1 +1,2 @@
-![style-lexa](https://user-images.githubusercontent.com/59770136/81330416-54cb5400-90a0-11ea-8f36-6fe15a52e464.png)
+![style tinder](https://user-images.githubusercontent.com/59770136/81331100-5ea18700-90a1-11ea-831b-0780430e1cf2.png)
+![style lexa](https://user-images.githubusercontent.com/59770136/81331095-5cd7c380-90a1-11ea-883e-b7d96f354c04.png)
