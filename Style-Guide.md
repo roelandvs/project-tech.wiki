@@ -1,1 +1,1 @@
-h
+![lexa styleguide](Users/roeland/Documents/HvA-juist/Jaar%202-juist/Blok%20Tech/Project%20Tech/style-lexa.png)
