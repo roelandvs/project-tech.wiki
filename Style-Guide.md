@@ -1,1 +1,1 @@
-![lexa styleguide](Users/roeland/Documents/HvA-juist/Jaar%202-juist/Blok%20Tech/Project%20Tech/style-lexa.png)
+![style-lexa](https://user-images.githubusercontent.com/59770136/81330416-54cb5400-90a0-11ea-8f36-6fe15a52e464.png)
