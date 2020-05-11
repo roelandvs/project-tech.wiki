@@ -1,4 +1,4 @@
-## Chapter 13: JavaScript And The Browser
+# Chapter 13: JavaScript And The Browser
 
 ### Networks and the internet
 A computer can use the internet to send bits to another computer. The computers on both ends must know what the bits are supposed to represent.
@@ -22,7 +22,7 @@ The tags `<>` within HTML provide structure to the file. `<!doctype html>` tells
 ### Compatibility and the browser wars
 In the earlier days of the web and the browsers of the web there were a lot more bugs. In the earlier stages of the web the dominating browser often changed. The dominating browser, being that it was the biggest, would feel entitled to unilaterally invent new features. The other browsers couldn't keep up with al the new features and started to get a lot of bugs. This is why browser used to have way more bugs. Nowadays there are multiple big browsers and there is a more universal support of features.
 
-## Chapter 14: The Document Object Model
+# Chapter 14: The Document Object Model
 
 
 
