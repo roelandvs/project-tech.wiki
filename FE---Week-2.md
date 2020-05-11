@@ -24,6 +24,9 @@ In the earlier days of the web and the browsers of the web there were a lot more
 
 # Chapter 14: The Document Object Model
 
+### Document structure
+`DOM` (Document Object Model) is the structure browsers use to represent a HTML file. For each box, there is an object, which we can interact with to find out things such as what HTML tag it represents and which boxes and text it contains.
 
+### Trees
 
 
