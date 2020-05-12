@@ -62,7 +62,8 @@ The size and position of an element can be accessed from JavaScript:
 - `clientHeight`: 
 - `getBoundingClientRect`: (pageXOffset)
 
-### Cascading styles
+# Tag Name exercise
+
 
 
 
