@@ -65,5 +65,8 @@ The size and position of an element can be accessed from JavaScript:
 # Tag Name exercise
 Wtf
 
+# Progressive Enhancement Research
+
+
 
 
