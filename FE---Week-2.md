@@ -28,5 +28,41 @@ In the earlier days of the web and the browsers of the web there were a lot more
 `DOM` (Document Object Model) is the structure browsers use to represent a HTML file. For each box, there is an object, which we can interact with to find out things such as what HTML tag it represents and which boxes and text it contains.
 
 ### Trees
+A tree is a structure that starts with one point, the root. From the root it expands into subelements/child elements. Eventually the tree branches will reach the leaves. The leaves are for example pieces of text or comment nodes.
+
+### Moving through the tree
+In theory you could move anywhere inside the DOM using parent and child links. But JS gives multiple convenience links:
+- `firstChild`
+- `lastChild`
+- `previousSibling`
+- `nextSibling`
+
+### Finding elements
+If you want to find a specific node in the DOM by following a fixed path starting with document.body is a bad idea. The structure of the DOM can change, and whitespaces between children of a parent are also seen as a child by JS. It is better to use one of the following:
+- `document.body.getElementsByTagName("a")[0];`
+- `getElementsByClassName`
+- `getElementById`
+
+### Changing the document
+You can change almost everything in the DOM using JS. These are multiple methods you can use:
+- `remove`: remove them from their current parent node
+- `appendChild`: adds new child to the end of the list of children of that node
+- `insertBefore`: inserts the node given as the first argument before the node given as the second argument
+- `replaceChild`: replaces a child node with another node. As arguments it needs an existing node and a new node. The replaced node must be a child of the element the method is called on.
+
+### Creating nodes
+Text nodes are created with the `document.createTextNode` method. If you loop child elements by using `getElementsByTagName` method you need to loop from end to beginning (i--). I don't exacly understand how it works, but just look into it when using it. 
+To create element nodes, you can use the `document.createElement` method. This method takes a tag name and returns a new empty node of the given type.
+
+### Layout
+The size and position of an element can be accessed from JavaScript:
+- `offsetWidth`:
+- `offsetHeight`: 
+- `clientWidth`:
+- `clientHeight`: 
+- `getBoundingClientRect`: (pageXOffset)
+
+### Cascading styles
+
 
 
