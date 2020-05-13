@@ -66,7 +66,17 @@ The size and position of an element can be accessed from JavaScript:
 Wtf
 
 # Progressive Enhancement Research
+Progressive Enhancement summarized into one sentence is: the principle of starting with a rock-solid foundation and then adding enhancements to it if you know certain visiting user-agents can handle the improved experience. This means that you build from simplicity to complexity. This gives you a strong foundation to fall back on when you start using more complex features and gives almost all users access to your website and the ability to interact with it in a working matter. [(Dwyer, 2009)](#bronnen)
 
+You accomplish this by building layers on top of each other in the correct order:
+1. `HTML`: clean semantic HTML. This allows user to navigate properly through the content of your website.
+2. `CSS`: This allows visual-based user to display the visual representation of the HTML content.
+3. `JS`: This allows JS-capable users to use additional usabilities.
+
+
+
+### Bronnen
+Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 13 mei 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 
 
