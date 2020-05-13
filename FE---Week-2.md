@@ -100,13 +100,22 @@ Sites are loaded with scripts. It could be done with multiple frameworks. You sh
 #### Feature checking
 Some JS features aren't available in all browsers. Always check if the features you use are supported by multiple browsers before implementing them in your JS.
 
+<br/>
+
+### Benefits of PE
+- `Accessibility`: Content is available for all users
+- `Portability`: Cross-browser and cross-device support
+- `Modularity`: Separated components makes site builds easier and more fault tolerant
+- `Site Performance`: Improved perceived page loading times, which created a better UX
+
+#### Accessibility
 
 
+#### Portability
 
+#### Modularity
 
-
-
-  
+#### Site Performance
   
 ### Bronnen
 Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 13 mei 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
