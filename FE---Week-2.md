@@ -22,6 +22,8 @@ The tags `<>` within HTML provide structure to the file. `<!doctype html>` tells
 ### Compatibility and the browser wars
 In the earlier days of the web and the browsers of the web there were a lot more bugs. In the earlier stages of the web the dominating browser often changed. The dominating browser, being that it was the biggest, would feel entitled to unilaterally invent new features. The other browsers couldn't keep up with al the new features and started to get a lot of bugs. This is why browser used to have way more bugs. Nowadays there are multiple big browsers and there is a more universal support of features.
 
+<br/>  
+
 # Chapter 14: The Document Object Model
 
 ### Document structure
@@ -62,8 +64,12 @@ The size and position of an element can be accessed from JavaScript:
 - `clientHeight`: 
 - `getBoundingClientRect`: (pageXOffset)
 
+<br/>  
+
 # Tag Name exercise
 Wtf
+
+<br/>  
 
 # Progressive Enhancement Research
 Progressive Enhancement summarized into one sentence is: the principle of starting with a rock-solid foundation and then adding enhancements to it if you know certain visiting user-agents can handle the improved experience. This means that you build from simplicity to complexity. This gives you a strong foundation to fall back on when you start using more complex features and gives almost all users access to your website and the ability to interact with it in a working matter. [(Dwyer, 2009)](#bronnen)
@@ -71,10 +77,20 @@ Progressive Enhancement summarized into one sentence is: the principle of starti
 You accomplish this by building layers on top of each other in the correct order:
 1. `HTML`: clean semantic HTML. This allows user to navigate properly through the content of your website.
 2. `CSS`: This allows visual-based user to display the visual representation of the HTML content.
-3. `JS`: This allows JS-capable users to use additional usabilities.
+3. `JS`: This allows JS-capable users to use additional usabilities.  
 
+<br/>  
 
+> #### The PE strategy consists of the following core principles:
+> - Basic content should be accessible to all web browsers
+> - Basic functionality should be accessible to all web browsers
+> - Sparse, semantic markup contains all content
+> - Enhanced layout is provided by externally linked CSS
+> - Enhanced behavior is provided by unobtrusive, externally linked JavaScript
+> - End-user web browser preferences are respected
 
+  
+  
 ### Bronnen
 Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 13 mei 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
