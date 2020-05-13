@@ -90,6 +90,20 @@ You accomplish this by building layers on top of each other in the correct order
 > - End-user web browser preferences are respected
 [(P. Dubay, 2018)](#bronnen)
 
+### PE voorbeelden
+#### Web Fonts
+Web fonts look nice, but on big sites it can take a while for them to load. That's why you should always use a system font as a fallback.
+
+#### Initial HTML
+Sites are loaded with scripts. It could be done with multiple frameworks. You should not use these scripts to load initial content because these won't be visible until the scripts are loaded. It’s always good to consider loading initial content from HTML to provide a better user experience.
+
+#### Feature checking
+Some JS features aren't available in all browsers. Always check if the features you use are supported by multiple browsers before implementing them in your JS.
+
+
+
+
+
 
 
   
