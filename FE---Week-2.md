@@ -88,11 +88,16 @@ You accomplish this by building layers on top of each other in the correct order
 > - Enhanced layout is provided by externally linked CSS
 > - Enhanced behavior is provided by unobtrusive, externally linked JavaScript
 > - End-user web browser preferences are respected
+[(P. Dubay, 2018)](#bronnen)
+
+
 
   
   
 ### Bronnen
 Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 13 mei 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+Dubay, F. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 21 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 
 
 
