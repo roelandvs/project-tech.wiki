@@ -1,5 +1,5 @@
 # Job Story
-**When I**'m ready to start looking for other single people, **I want** to create a dating account that describes me, **so I** can start looking for people with similar interests as me.
+**When I**'m ready to start looking for other single people, **I want** to create a dating account that describes me quickly, **so I** can start looking for people with similar interests as me.
 
 I chose this job story because I noticed how different dating websites handled registering. Some sites were way more specific and harder to do than others, and some were incredibly short and quick to do. I wanted to find the balance between them for myself.
 
