@@ -130,3 +130,8 @@ Op de app vind je de mensen terug uit je omgeving. Vind je iemand leuk? Like hem
 * liking
 * sending a 'hello' so the person can see your like, and send one back to get a match
 * displaying who you crossed paths with
+
+<br/>
+
+## Conclusion
+Going to add conclusion on 15-05-20
