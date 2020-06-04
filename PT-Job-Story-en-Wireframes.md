@@ -1,6 +1,6 @@
 # Job Story
 
-**When I** register myself on a dating site, **I want** to be able to add my profile and taste in music in a quick and easy way, **so that I** can find people that have a similar music taste as me
+**When I** register myself on a dating site, **I want** to be able to add my profile and taste in music in a quick and easy way, **so that I** can find people that have a similar taste in music as me
 
 I chose this job story because I noticed how different dating websites handled registering. Some sites were way more specific and harder to do than others, and some were incredibly short and quick to do. I wanted to find the balance between them for myself.
 
