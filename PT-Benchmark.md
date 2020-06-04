@@ -1,7 +1,7 @@
 ![dating picture](https://liftoff.io/wp-content/uploads/2019/02/dating2019-img-resources-04.png)  
 
 ## Tinder
-Match. Chat. Date. Tinder is makkelijk en leuk: swipe naar rechts als je iemand leuk vindt of naar links als je iemand wilt overslaan. Als iemand jou ook leuk vindt, zijn jullie een match! Wij zijn de uitvinders van het dubbel-liken; twee mensen zijn alleen een match wanneer ze elkaar allebei leuk vinden. Geen stress. Geen afwijzing. Tik op de profielen die je leuk vindt en chat online met je matches - om vervolgens je telefoon weg te leggen en ze in het echt te ontmoeten, om samen iets nieuws te beginnen.
+Match. Chat. Date. Tinder is makkelijk en leuk: swipe naar rechts als je iemand leuk vindt of naar links als je iemand wilt overslaan. Als iemand jou ook leuk vindt, zijn jullie een match! Wij zijn de uitvinders van het dubbel-liken; twee mensen zijn alleen een match wanneer ze elkaar allebei leuk vinden. Geen stress. Geen afwijzing. Tik op de profielen die je leuk vindt en chat online met je matches - om vervolgens je telefoon weg te leggen en ze in het echt te ontmoeten, om samen iets nieuws te beginnen. [(Tinder, 2020)](#bronnen)
 
 
 ### User intentions
@@ -36,7 +36,7 @@ Match. Chat. Date. Tinder is makkelijk en leuk: swipe naar rechts als je iemand 
 
 
 ## Lexa
-Als je op zoek bent naar een serieuze relatie is dating met Lexa een leuk avontuur. Zoek singles, stuur berichten en maak online kennis. Spreek af voor een date of bezoek een van onze Lexa events voor singles. De datingapp van Lexa is een geweldige manier om nieuwe mannen of vrouwen te ontmoeten, vrienden te maken en misschien wel jouw liefde te vinden. Je kunt gesprekken starten met leuke singles en misschien houd je er ook wel leuke nieuwe vrienden aan over?
+Als je op zoek bent naar een serieuze relatie is dating met Lexa een leuk avontuur. Zoek singles, stuur berichten en maak online kennis. Spreek af voor een date of bezoek een van onze Lexa events voor singles. De datingapp van Lexa is een geweldige manier om nieuwe mannen of vrouwen te ontmoeten, vrienden te maken en misschien wel jouw liefde te vinden. Je kunt gesprekken starten met leuke singles en misschien houd je er ook wel leuke nieuwe vrienden aan over? [(Google Play, 2020)](#bronnen)
 
 ### User intentions
 * looking for serious a serious relationship (focus)
@@ -68,7 +68,7 @@ Als je op zoek bent naar een serieuze relatie is dating met Lexa een leuk avontu
 
 
 ## Pepper
-Met de Pepper dating app kan je op een leuke manier interessante mannen en vrouwen leren kennen & daten. Met een collage van foto’s en video’s kun je makkelijk laten zien wat jouw hobby’s zijn en waar je liefde naar uitgaat. Ook krijg je snel een goed beeld van andere singles: wie ze zijn en wat ze bezig houdt. Wij houden je live op de hoogte als iemand jou liket, een bericht of chat stuurt en met je wil daten.
+Met de Pepper dating app kan je op een leuke manier interessante mannen en vrouwen leren kennen & daten. Met een collage van foto’s en video’s kun je makkelijk laten zien wat jouw hobby’s zijn en waar je liefde naar uitgaat. Ook krijg je snel een goed beeld van andere singles: wie ze zijn en wat ze bezig houdt. Wij houden je live op de hoogte als iemand jou liket, een bericht of chat stuurt en met je wil daten. [(Google Play, 2019)](#bronnen)
 
 ### User intentions
 * looking for your true love
@@ -102,7 +102,7 @@ Met de Pepper dating app kan je op een leuke manier interessante mannen en vrouw
 
 
 ## Happn
-Op de app vind je de mensen terug uit je omgeving. Vind je iemand leuk? Like hem of haar dan anoniem. Je Like blijft geheim, tenzij het wederzijds is. Als je je wilt onderscheiden van de rest, stuur dan een Hello. De persoon die je leuk vindt, ontvangt dan een melding. Is de Like wederzijds, dan heb je een Crush! Je kunt vervolgens een gesprek met elkaar aanknopen. Ga er even goed voor zitten, kom met een originele openingszin en schrijf iets aardigs!
+Op de app vind je de mensen terug uit je omgeving. Vind je iemand leuk? Like hem of haar dan anoniem. Je Like blijft geheim, tenzij het wederzijds is. Als je je wilt onderscheiden van de rest, stuur dan een Hello. De persoon die je leuk vindt, ontvangt dan een melding. Is de Like wederzijds, dan heb je een Crush! Je kunt vervolgens een gesprek met elkaar aanknopen. Ga er even goed voor zitten, kom met een originele openingszin en schrijf iets aardigs! [(Google Play, 2020)](#bronnen)
 
 ### User intentions
 * looking for a date
@@ -135,3 +135,15 @@ Op de app vind je de mensen terug uit je omgeving. Vind je iemand leuk? Like hem
 
 ## Conclusion
 Going to add conclusion on 15-05-20
+
+### Bronnen
+
+Tinder. (2020). Wat is Tinder? Geraadpleegd op 13 mei 2020, van https://www.help.tinder.com/hc/nl/articles/115004647686-Wat-is-Tinder-\
+
+Google Play. (2020). Lexa - Date serieuze singles, ontmoet jouw match! - Apps op Google Play. Geraadpleegd op 14 mei 2020, van https://play.google.com/store/apps/details?id=net.ilius.android.lexa&hl=nl
+
+Google Play. (2019, 26 april). Pepper. Dating en liefde. - Apps op Google Play. Geraadpleegd op 14 mei 2020, van https://play.google.com/store/apps/details?id=nl.pepper.app&hl=nl
+
+Google Play. (2020). Happn - Local dating app - Apps op Google Play. Geraadpleegd op 14 mei 2020, van https://play.google.com/store/apps/details?id=com.ftw_and_co.happn&hl=nl
+
+
