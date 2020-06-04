@@ -134,7 +134,7 @@ Op de app vind je de mensen terug uit je omgeving. Vind je iemand leuk? Like hem
 <br/>
 
 ## Conclusion
-Going to add conclusion on 15-05-20
+Tijdens het maken van accounts voor de verschillende datingsites viel het mij op hoe verschillend de aanpak van het registreren was. Sommige datingsites deden het heel uitgebreid waarbij je alle gegevens tijdens het profiel maken moet invullen, en andere legde de drempel van het registreren een stuk lager en geven de optie om het later nog uit te breiden. Ik vind de korte registraties een stuk fijner om zelf te doorlopen. De registraties van Lexa en Pepper vond ik erg vervelend om uit te voeren. Omdat het registreren mij het meest opviel/irriteerde wil ik zelf verder gaan met registreren om dit goed uit te kunnen voeren, en niet al te uitgebreid te maken. 
 
 ### Bronnen
 
