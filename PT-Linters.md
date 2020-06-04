@@ -53,6 +53,13 @@ I've downloaded ESLint. I still have some problems using it. I don't see the err
 
 <img width="556" alt="Schermafbeelding 2020-06-04 om 22 36 30" src="https://user-images.githubusercontent.com/59770136/83808074-68c0a080-a6b4-11ea-89ef-f60573c814af.png">
 
+## Installed packages
+[Emmet](https://emmet.io/): This package enables you to type dynamic CSS expressions or ‘abbreviations’ and have them expand into fully-functioning code.
+
+[Less2css](https://packagecontrol.io/packages/Less2Css): This package converts less files to css compressed css files. I used this during my internship, but I actually want to start using Sass instead because it is better on a lot of fronts. [This](https://css-tricks.com/sass-vs-less/) article explains it in more detail. <br/>
+
+I also adjusted the color theme, but I didn't install a package for that. I like to switch between themes based on how late it is. I tried to look for a package that has color themes for json files, because it is a quite bland look currently.
+
 ### Bronnen
 Guimarães, G. (2019, 6 december). What is a linter and why your team should use it? Geraadpleegd op 4 juni 2020, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 
