@@ -49,9 +49,9 @@ It has support for many libraries, such as jQuery, QUnit, NodeJS, Mocha, and so 
 [(Bellairs, 2019)](#bronnen)
 
 ## My linter choice
-I've downloaded ESLint. I still have some problems using it. I don't see the errors ESLint encounter on Sublime, but if I type `npx eslint index.js` in the terminal it does find errors. I have installed ESLint based on my preferences. 
+I've downloaded ESLint. I still have some problems using it. I don't see the errors ESLint encounter on Sublime, but if I type `npx eslint index.js` in the terminal it does find errors. I have installed ESLint based on my preferences. I instantly got 58 errors because I didn't use semicolons, but I want to start to use them, and mixed tabs and spaces as indents. I did some quick fixes by using `eslint --fix index.js`.
 
-
+<img width="556" alt="Schermafbeelding 2020-06-04 om 22 36 30" src="https://user-images.githubusercontent.com/59770136/83808074-68c0a080-a6b4-11ea-89ef-f60573c814af.png">
 
 ### Bronnen
 Guimarães, G. (2019, 6 december). What is a linter and why your team should use it? Geraadpleegd op 4 juni 2020, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
