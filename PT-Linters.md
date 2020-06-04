@@ -36,9 +36,25 @@ There are many different linters out there. Depending on the programming languag
 - kibit for Clojure, ClojureScript, cljx, and other Clojure variants. <br/>
 [(Guimarães, 2019)](#bronnen)
 
+## Popular JS linters
+
+1. JSLint <br/>
+JSLint is a JavaScript syntax checker and validator. JSLint scans JavaScript source code to find a problem; it returns a message describing the problem and an approximate location (line number) within the source. It reports a syntax error, some style conventions issues, and other structural problems of code.
+
+2. ESLint <br/>
+ESLint is completely configurable and pluggable, every single rule is a plug-in, and you can add more dynamically during runtime. Every rule runs with only basic syntax validation, or mixes and matches the bundled rules and your custom rules to make ESLint perfect for your project. A developer can modify which rules your project uses either by using a configuration file.
+
+3. JSHint <br/>
+It has support for many libraries, such as jQuery, QUnit, NodeJS, Mocha, and so on. JSHint is used to enforce coding conventions and style guides. JSHint is configurable and available through the node package manager (npm). Developers can control JSHint's behavior through specifying linting options. <br/>
+[(Bellairs, 2019)](#bronnen)
+
+## My linter choice
+I've downloaded ESLint. I still have some problems using it. I don't see the errors ESLint encounter on Sublime, but if I type `npx eslint index.js` in the terminal it does find errors. I have installed ESLint based on my preferences. 
+
+
+
 ### Bronnen
 Guimarães, G. (2019, 6 december). What is a linter and why your team should use it? Geraadpleegd op 4 juni 2020, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 
-
-
+Bellairs, R. (2019, 19 maart). The Top JavaScript Linting Tools. Geraadpleegd op 4 juni 2020, van https://www.codeguru.com/tools/the-top-five-javascript-linting-tools.html
 
