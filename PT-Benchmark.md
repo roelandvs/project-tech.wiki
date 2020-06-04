@@ -146,4 +146,7 @@ Google Play. (2019, 26 april). Pepper. Dating en liefde. - Apps op Google Play. 
 
 Google Play. (2020). Happn - Local dating app - Apps op Google Play. Geraadpleegd op 14 mei 2020, van https://play.google.com/store/apps/details?id=com.ftw_and_co.happn&hl=nl
 
+Image:
+Liftoff. (2019). Dating Apps Research [Foto]. Geraadpleegd van https://liftoff.io/blog/2019-dating-apps-research/
+
 
