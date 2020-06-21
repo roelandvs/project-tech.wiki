@@ -37,9 +37,40 @@ Some JS features aren't available in all browsers. Always check if the features 
 
 <br/>
 
-## Mijn PE gebruik
+# Mijn PE gebruik
 
-  
+## HTML
+<img width="550" alt="Schermafbeelding 2020-06-21 om 19 01 12" src="https://user-images.githubusercontent.com/59770136/85230611-9fefbb00-b3f1-11ea-85a2-ed23d165083b.png">
+
+<br/> 
+<br/> 
+Met alleen HTML heb je een kaal formulier dat opgedeeld is in meerdere fieldsets. Deze zijn met JS aparte stappen in het registreer proces. De input velden worden ook gecontroleerd (en sommige zijn verplicht) zodra de gebruiker op de "submit" knop klikt onderaan het formulier. Met alleen HTML is het dus eenvoudig mogelijk om een profiel aan te maken.
+
+Verder wilde ik de "next" en "back" links liever onzichtbaar maken. Dit had ik gedaan door een `style="display: none;"` attribute toe te voegen. Dit heb ik later weer weg gehaald aangezien dit tegen separation of concerns in gaat.
+<br/>
+<br/>
+<img width="507" alt="Schermafbeelding 2020-06-21 om 18 57 30" src="https://user-images.githubusercontent.com/59770136/85230522-13dd9380-b3f1-11ea-98bb-b5214cdbcf03.png">
+
+<br/>
+
+### HTML & CSS
+<img width="550" alt="Schermafbeelding 2020-06-21 om 19 15 17" src="https://user-images.githubusercontent.com/59770136/85230930-96ffe900-b3f3-11ea-89cc-c52b351e9d36.png">
+<br/>
+
+Met CSS wordt de opmaak gedaan van het form. De UI/UX wordt aanzienlijk verbeterd. De input velden en knoppen worden een stuk aantrekkelijker en tonen duidelijker de functie en het belang van de knop. <br/>
+
+<img width="200" alt="Schermafbeelding 2020-06-21 om 19 28 06" src="https://user-images.githubusercontent.com/59770136/85231170-5a34f180-b3f5-11ea-8a5f-7715fd14b65f.png"> <br/>
+
+Ook weergeven de radio buttons hun waarde in de button zelf. Verder worden de "Next" en "Back" links onzichtbaar aangezien die geen nut hebben zonder JS.
+<br/>
+
+### HTML & CSS & JS
+<img width="1440" alt="Schermafbeelding 2020-06-21 om 19 35 49" src="https://user-images.githubusercontent.com/59770136/85231348-9157d280-b3f6-11ea-97f7-134724fba087.png"> <br/>
+
+Javascript voegt veel interactie toe. Ten eerste wordt het formulier in verschillende stappen opgedeeld om heet voor de gebruiker overzichtelijk en eenvoudig te houden. 
+Elk input veld wordt nu per fieldset/stap gecontroleerd. Deze geeft ook duidelijk aan wat er verkeerd is aan het veld, en toont duidelijk om welk veld het gaat. 
+Ten slotte komt er ook een progressie balk bovenaan het formulier te staan die aantoont hoe ver de gebruiker is in het registreer proces. 
+
 ### Bronnen
 Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 13 mei 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
