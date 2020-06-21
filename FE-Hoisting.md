@@ -23,6 +23,14 @@ Alle variabelen worden gehoisd. In feite worden `var`, `let`, `const`, `function
 
 Met `var` kun je de variabelen loggen in de console voordat hij gedeclareerd is, en dan zou je `undefined` terug krijgen. Met `let` zal je een reference error krijgen. Bij `let` wordt de waarde namelijk niet gelijk gesteld aan undefined als hij gedeclareerd wordt. Hij krijgt pas waarde als je er een waarde aan toe kent. Een voordeel hier van is dat het pollution of the global scope vermeid. 
 
+```JS
+console.log(myName); //returns undefined
+console.log(myAge); //returns reference error
+
+var myName = "Roeland";
+let myAge = "20";
+```
+
 <br/>
 
 ### Bronnen
