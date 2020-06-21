@@ -35,15 +35,10 @@ Some JS features aren't available in all browsers. Always check if the features 
 - `Modularity`: Separated components makes site builds easier and more fault tolerant
 - `Site Performance`: Improved perceived page loading times, which created a better UX
 
-#### Accessibility
-
-#### Portability
-
-#### Modularity
-
-#### Site Performance
-
 <br/>
+
+## Mijn PE gebruik
+
   
 ### Bronnen
 Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 13 mei 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
