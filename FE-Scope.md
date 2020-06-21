@@ -48,4 +48,5 @@ for (let i=0; i<10; i++) {
 }
 ```
 <br/>
+### Bronnen
 Liew, Z. (2019, 16 januari). JavaScript Scope and Closures. Geraadpleegd op 21 juni 2020, van https://css-tricks.com/javascript-scope-closures/
