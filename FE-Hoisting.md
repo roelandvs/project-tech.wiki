@@ -25,6 +25,7 @@ Met `var` kun je de variabelen loggen in de console voordat hij gedeclareerd is,
 
 <br/>
 
+### bronnen
 Sandhu, S. (2020, 5 juni). What is Hoisting in JavaScript? - JavaScript In Plain English. Geraadpleegd op 21 juni 2020, van https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
 
 Ruzicka, V. (2018, 9 februari). Javascript hoisting, var, let and const variables. Geraadpleegd op 21 juni 2020, van https://www.vojtechruzicka.com/javascript-hoisting-var-let-const-variables/
