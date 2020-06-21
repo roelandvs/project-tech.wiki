@@ -1,1 +1,2 @@
 ## Closure
+Een closure wordt gemaakt wanneer een inner function toegang probeert te krijgen tot de scope van zijn buitenste functie. Closures bestaan uit de eigen scope, de scope van alle parents en de global scope. Je kan dus wel van inner function bij de variabelen van de functies er boven, maar andersom werkt het niet. 
